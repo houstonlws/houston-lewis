@@ -1,7 +1,7 @@
 projects:
   - name: pbm
     title: Print Bill Master
-    description: A containerized microservices platform for print billing and device metrics — designed with clear service boundaries, Docker-based deployment, and infrastructure choices that mirror production cloud patterns. Built outside of client work to demonstrate architecture discipline and end-to-end systems delivery.
+    description: Print Bill Master helps teams track printer usage, submit maintenance requests, and generate billing records for each department. I built the backend with Java 17 microservices and used Docker Compose to run the services together.
     image: /assets/images/pbm-thumbnail.png
     tags: [Microservices, Java 17, Docker, MySQL, REST APIs]
     link: https://github.com/houstonlws/PBM

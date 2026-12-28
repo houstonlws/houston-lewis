@@ -1,14 +1,14 @@
-- name: GCP Professional Cloud Architect
-  url: https://www.credly.com/badges/3a6f436b-014b-4822-9c5b-1fe4a5ce8f3b/linked_in?t=tiopyd
+- name: Google Cloud Certified Professional Cloud Architect
+  url: https://www.credly.com/badges/3a6f436b-014b-4822-9c5b-1fe4a5ce8f3b
   class: devicon-google-plain
-  description: July, 2026
+  description: Issued July 2026 · Expires July 2028
 
-- name: Implementing CI/CD Pipelines on Google Cloud
-  url: https://www.credly.com/earner/earned/badge/b9afbb97-e55c-4600-a78c-b8153f3278e7
+- name: Implement CI/CD Pipelines on Google Cloud Skill Badge
+  url: https://www.credly.com/badges/b9afbb97-e55c-4600-a78c-b8153f3278e7
   class: devicon-google-plain
-  description: September, 2025
+  description: Issued September 2025
 
 - name: AWS Certified Cloud Practitioner
-  url: https://www.credly.com/badges/dc515493-089a-4a4d-bc80-8955806f15d1/public_url
+  url: https://www.credly.com/badges/dc515493-089a-4a4d-bc80-8955806f15d1
   class: devicon-amazonwebservices-plain
-  description: September, 2024
+  description: Issued September 2024

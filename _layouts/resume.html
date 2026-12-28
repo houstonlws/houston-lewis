@@ -75,7 +75,7 @@
         margin: 0 0 14px;
       }
 
-      .resume-summary {
+      .resume-header .resume-summary {
         color: var(--muted);
         margin: 16px 0 0;
         max-width: 72ch;
@@ -94,6 +94,11 @@
 
       .resume-entry-title {
         font-weight: 600;
+      }
+
+      .resume-entry-title a {
+        color: inherit;
+        text-underline-offset: 3px;
       }
 
       .resume-entry-meta {
@@ -150,7 +155,26 @@
         border-radius: 8px;
       }
 
+      @media screen and (max-width: 576px) {
+        .resume {
+          padding: 24px 16px;
+        }
+
+        .resume-entry-header {
+          flex-direction: column;
+          gap: 2px;
+        }
+      }
+
       @media print {
+        .resume-entry, .resume-tags {
+          break-inside: avoid;
+        }
+
+        .resume-section h2 {
+          break-after: avoid;
+        }
+
         .resume-actions {
           display: none;
         }
@@ -161,7 +185,7 @@
         }
 
         body {
-          font-size: 12px;
+          font-size: 13px;
         }
 
         a {
@@ -181,6 +205,7 @@
         <h1>{{ site.title }}</h1>
         <p>{{ site.description }}</p>
         <div class="resume-contact">
+          <span>{{ site.data.hero.location }}</span>
           <a href="mailto:{{ site.email }}">{{ site.email }}</a>
           <a href="{{ site.linkedin }}">LinkedIn</a>
           <a href="{{ site.github }}">GitHub</a>
@@ -199,6 +224,8 @@
           <div class="resume-entry-company">{{ job.company }}</div>
           {% if job.description %}
           <p class="resume-entry-description">{{ job.description }}</p>
+          {% elsif job.technologies %}
+          <p class="resume-entry-description">{{ job.technologies | map: 'name' | join: ' · ' }}</p>
           {% endif %}
           {% if job.roles %}
           <ul>
@@ -212,10 +239,10 @@
       </section>
 
       <section class="resume-section">
-        <h2>Certifications</h2>
+        <h2>Cloud Credentials</h2>
         {% for certification in site.data.certifications %}
         <article class="resume-entry">
-          <div class="resume-entry-title">{{ certification.name }}</div>
+          <div class="resume-entry-title"><a href="{{ certification.url }}">{{ certification.name }}</a></div>
           <div class="resume-entry-company">{{ certification.description }}</div>
         </article>
         {% endfor %}

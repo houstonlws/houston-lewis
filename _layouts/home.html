@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{{ page.title }}</title>
+    <title>{{ page.title }} — {{ site.description | escape }}</title>
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
     <meta name="description" content="{{ site.seo_description | default: site.description }}" />
     <meta property="og:title" content="{{ page.title }} — {{ site.description }}" />
     <meta property="og:description" content="{{ site.seo_description | default: site.description }}" />

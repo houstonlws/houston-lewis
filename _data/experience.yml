@@ -1,16 +1,46 @@
-- date: 10/2025 – Present
+- date: 09/2026 – Present
+  title: Full Stack Engineer
+  company: TEKsystems
+  technologies:
+    - name: Java
+      class: devicon-java-plain
+    - name: Spring Boot
+      class: devicon-spring-plain
+    - name: Angular
+      class: devicon-angular-plain
+    - name: TypeScript
+      class: devicon-typescript-plain
+    - name: Spring Batch
+      class: devicon-spring-plain
+    - name: PostgreSQL
+      class: devicon-postgresql-plain
+    - name: AWS
+      class: devicon-amazonwebservices-plain-wordmark
+    - name: Kafka
+      class: devicon-apachekafka-plain
+    - name: Amazon MQ
+      class: fa-solid fa-envelope
+    - name: Jenkins
+      class: devicon-jenkins-plain
+    - name: Full-Stack Development
+      class: fa-solid fa-layer-group
+    - name: Web Technologies
+      class: fa-solid fa-code
+    - name: Software Infrastructure
+      class: fa-solid fa-server
+    - name: Artificial Intelligence
+      class: fa-solid fa-brain
+
+- date: 09/2025 – 09/2026
   title: Senior Tech Analyst
   company: Infosys
-  description: I develop and improve Java/Spring Boot microservices for a large enterprise logistics and billing platform — shipping production code while analyzing how data moves, where things break, and what needs to change to keep the platform reliable and aligned with business goals.
+  description: I worked with PostgreSQL while maintaining freight billing services and the tools operations teams used to track shipments and invoices.
   roles:
-    - Develop and maintain Java/Spring Boot microservices — REST APIs, service integration, and production fixes across the billing and logistics platform
-    - Build and extend Spring Batch jobs and event-driven processing, including pub/sub consumers using Kafka and the AWS SDK in Java and Python
-    - Analyze freight invoice ingestion and messaging workflows to identify bottlenecks — then implement the code and infra changes to resolve them
-    - Manage CI/CD pipelines and infrastructure changes with Terraform, following cloud and deployment best practices
-    - Operate platform and cloud resources via CLI — AWS CLI for resource actions, Terraform commands for infrastructure changes, and Python scripts for operational workflows
-    - Utilize AI-assisted workflows to reduce delivery time on development, analysis, and operational tasks
-    - Support operational tooling that gives stakeholders visibility into shipment and billing data
-    - Monitor platform health in Splunk and align technical improvements with business priorities
+    - Monitored platform health in Splunk and resolved invoice processing bottlenecks in Java and Spring Boot services.
+    - Designed and maintained AWS messaging pipelines and queues. Built Spring Batch jobs and Kafka consumers.
+    - Managed CI/CD pipelines and applied AWS infrastructure changes with Terraform.
+    - Used the AWS CLI and Python scripts to manage cloud resources and run operational workflows.
+    - Used AI-assisted development tools to analyze code and support day-to-day operations.
   technologies:
     - name: Java
       class: devicon-java-plain
@@ -18,6 +48,8 @@
       class: devicon-spring-plain
     - name: Spring Batch
       class: devicon-spring-plain
+    - name: PostgreSQL
+      class: devicon-postgresql-plain
     - name: Microservices
       class: fa fa-server
     - name: AWS
@@ -39,16 +71,14 @@
     - name: React
       class: devicon-react-plain
 
-- date: 06/2021 – 10/2025
-  title: Senior Full Stack Developer
+- date: 06/2021 – 09/2025
+  title: Senior Full Stack Engineer
   company: Infosys
-  description: Over four years at Infosys, I built and maintained Java/Spring Boot microservices at scale — delivering REST APIs, full-stack features, and AWS cloud deployments while shaping integration patterns that keep distributed platforms maintainable. Moved into Senior Tech Analyst in October 2025 to combine hands-on development with platform analysis and cloud architecture.
+  description: I built and supported web applications on AWS, working across the database, APIs, and user interface.
   roles:
-    - Built and maintained Java/Spring Boot microservices with PostgreSQL backends and REST API contracts
-    - Delivered full-stack features — Spring Boot services paired with React, Vue, and Angular front ends
-    - Owned service performance, reliability, and maintainability in production AWS environments
-    - Deployed and maintained applications on AWS with increasing ownership of CI/CD and infrastructure workflows
-    - Partnered on operational and stakeholder-facing tooling to support business workflows and system visibility
+    - Built Java and Spring Boot microservices backed by PostgreSQL and helped define REST API contracts between services.
+    - Connected React, Vue, and Angular interfaces to Spring Boot services.
+    - Improved service performance and reliability in production and managed AWS deployments through CI/CD pipelines.
   technologies:
     - name: Java
       class: devicon-java-plain
@@ -72,12 +102,12 @@
       class: devicon-angularjs-plain
 
 - date: 02/2021 – 06/2021
-  title: Full Stack Developer
+  title: Full Stack Software Developer
   company: Revature
-  description: Completed an intensive 16-week training program focused on enterprise Java development — the engineering foundation I built on before moving into cloud systems and platform analysis.
+  description: I completed a 16-week training program in enterprise Java development.
   roles:
-    - Built REST microservices with Java, Spring Boot, and Angular following test-driven development practices
-    - Shipped capstone projects with SQL-backed APIs, JUnit test coverage, and AWS deployment exposure
+    - Used test-driven development to build Java and Spring Boot REST services and Angular interfaces.
+    - Built capstone projects with SQL-backed APIs and JUnit tests and gained experience deploying to AWS.
   technologies:
     - name: Java
       class: devicon-java-plain
@@ -87,7 +117,7 @@
       class: devicon-spring-plain
     - name: JDBC
       class: fa-solid fa-database
-    - name: Junit
+    - name: JUnit
       class: devicon-junit-plain
     - name: Angular
       class: devicon-angularjs-plain
@@ -102,12 +132,12 @@
     - name: Microservices
       class: fa fa-server
 
-- date: 06/2019 – 02/2021
+- date: 07/2019 – 02/2021
   title: Graphic Designer
   company: North Carolina Central University
-  description: Ran the campus print shop — translating client needs into deliverables, managing projects end to end, and meeting tight deadlines across print and digital work.
+  description: I moved several campus print services to an online storefront and styled its components with HTML and CSS. I also designed print materials in Adobe Creative Cloud and helped customers choose materials within their budgets.
 
 - date: 05/2018 – 06/2019
   title: Print Specialist
   company: Office Depot
-  description: Handled customer-facing print projects from business cards to large-format banners, while keeping equipment running and inventory stocked.
+  description: I managed print orders from business cards to large-format banners, maintained equipment, and tracked supplies.

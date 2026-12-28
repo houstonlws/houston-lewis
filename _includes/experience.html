@@ -8,12 +8,13 @@
           <span class="experience-card-title">{{ job.title }}</span>
           <span class="experience-card-meta">{{ job.company }} · {{ job.date }}</span>
           {% if job.technologies %}
+          {% assign preview_limit = 3 %}
           <div class="experience-card-preview">
-            {% for technology in job.technologies limit:4 %}
+            {% for technology in job.technologies limit:preview_limit %}
             <span class="experience-card-preview-tag">{{ technology.name }}</span>
             {% endfor %}
-            {% if job.technologies.size > 4 %}
-            <span class="experience-card-preview-more">+{{ job.technologies.size | minus: 4 }}</span>
+            {% if job.technologies.size > preview_limit %}
+            <span class="experience-card-preview-more">+{{ job.technologies.size | minus: preview_limit }}</span>
             {% endif %}
           </div>
           {% endif %}
@@ -33,7 +34,7 @@
         </ul>
         {% endif %}
         {% if job.technologies %}
-        <h5 class="experience-card-label">Technologies</h5>
+        <h5 class="experience-card-label">Skills & Technologies</h5>
         <ul class="experience-card-technologies">
           {% for technology in job.technologies %}
           <li class="experience-card-technologies-item">

@@ -2,12 +2,8 @@
   class: devicon-java-plain
 - name: Spring Boot
   class: devicon-spring-plain
-- name: Spring Batch
-  class: devicon-spring-plain
-- name: Microservices
-  class: fa fa-server
-- name: PostgreSQL
-  class: devicon-postgresql-plain
+- name: Angular
+  class: devicon-angular-plain
 - name: React
   class: devicon-react-original
 - name: TypeScript
@@ -16,12 +12,20 @@
   class: devicon-amazonwebservices-plain-wordmark
 - name: Google Cloud
   class: devicon-google-plain
+- name: Microservices
+  class: fa fa-server
+- name: PostgreSQL
+  class: devicon-postgresql-plain
+- name: Spring Batch
+  class: devicon-spring-plain
 - name: Terraform
   class: devicon-terraform-plain
 - name: CI/CD
   class: fa-solid fa-cogs
 - name: Kafka
   class: devicon-apachekafka-plain
+- name: Amazon MQ
+  class: fa-solid fa-envelope
 - name: Docker
   class: devicon-docker-plain
 - name: Jenkins
@@ -30,6 +34,10 @@
   class: fa-solid fa-chart-line
 - name: Python
   class: devicon-python-plain
+- name: Software Infrastructure
+  class: fa-solid fa-server
+- name: AI-Assisted Development
+  class: fa-solid fa-brain
 - name: Design Patterns
   class: fa-solid fa-sitemap
 - name: System Integration
